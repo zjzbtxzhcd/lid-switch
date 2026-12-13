@@ -1,0 +1,6 @@
+*.swift text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+*.dmg binary
+*.zip binary
+*.png binary
